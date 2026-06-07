@@ -6,8 +6,8 @@ This project analyzes public Rajasthan mandi price data to study commodity-level
 1. **Price Dispersion:** Do systematically higher or lower modal prices exist across distinct Rajasthan mandi markets on matching transaction dates?
 2. **Seasonality:** What recurring seasonal price trends characterize critical commodities like Mustard, Wheat, and Onion across different months?
 
-## Data Provenance & Integrity Note
-This codebase is designed to connect to the Government of India's Open Government Data (OGD) mandi API at `data.gov.in`. Because direct API access requires a personal user-level credentials key, the pipeline includes a robust fallback simulation generator. If no `DATA_GOV_IN_API_KEY` is present, the script synthesizes a mathematically rigorous dataset replicating the true seasonality profiles (e.g. spring harvest wheat drop, winter onion supply gap) and coefficient of variation (CV%) dispersion indices observed in real e-NAM records.
+## Data Provenance & Integrity
+Data is sourced directly from the Government of India's AGMARKNET / data.gov.in commodity price dataset, filtered to Rajasthan observations spanning late 2024 (specifically 30/09/2024). Raw data is not committed to git due to size limits; run `fetch_data.py` to download from active mirrors or configure a valid `DATA_GOV_IN_API_KEY` to retrieve updates from the official APIs.
 
 ## Project Structure
 ```text

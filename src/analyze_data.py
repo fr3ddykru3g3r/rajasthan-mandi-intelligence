@@ -122,8 +122,11 @@ def generate_dashboard_json(df):
     for comm in df["commodity"].unique():
         comm_df = df[df["commodity"] == comm]
         std_price = comm_df["modal_price"].std()
+        std_price = 0.0 if pd.isna(std_price) else std_price
         mean_price = comm_df["modal_price"].mean()
+        mean_price = 0.0 if pd.isna(mean_price) else mean_price
         cv = (std_price / mean_price) * 100 if mean_price > 0 else 0
+        cv = 0.0 if pd.isna(cv) else cv
         dispersion.append({
             "commodity": comm,
             "mean_price": round(mean_price, 2),
