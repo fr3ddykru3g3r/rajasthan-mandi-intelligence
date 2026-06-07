@@ -1,2457 +1,424 @@
 {
   "summary": {
-    "total_records": 233,
-    "total_mandis": 36,
+    "total_records": 19,
+    "total_mandis": 4,
     "commodities": [
-      "Cowpea (Lobia/Karamani)",
-      "Green Gram (Moong)(Whole)",
-      "Potato",
-      "Wheat",
-      "Corriander Seed",
-      "Lentil (Masur)(Whole)",
-      "Paddy(Dhan)(Common)",
-      "Soyabean",
-      "Maize",
-      "Bengal Gram(Gram)(Whole)",
-      "Mustard",
-      "Bajra(Pearl Millet/Cumbu)",
-      "Jowar(Sorghum)",
-      "Garlic",
-      "Banana",
-      "Bottle Gourd",
       "Brinjal",
-      "Green Chilli",
-      "Mousambi(Sweet Lime)",
-      "Pomegranate",
-      "Bhindi(Ladies Finger)",
-      "Lemon",
-      "Apple",
-      "Papaya",
-      "Pineapple",
-      "Cummin Seed(Jeera)",
-      "Methi Seeds",
-      "Onion",
-      "Barley (Jau)",
-      "Tomato",
-      "Black Gram (Urd Beans)(Whole)",
-      "Guar Seed(Cluster Beans Seed)",
-      "Moath Dal",
-      "Cauliflower",
-      "Cucumbar(Kheera)",
-      "Tender Coconut",
-      "Tinda",
-      "Water Melon",
-      "Coconut",
-      "Orange",
-      "Capsicum",
-      "Ginger(Green)",
-      "Long Melon(Kakri)",
-      "Rose(Loose))",
-      "Linseed",
+      "Wheat",
+      "Bengal Gram(Gram)(Whole)",
+      "Black Gram(Urd Beans)(Whole)",
       "Bitter Gourd",
-      "Cluster Beans",
-      "Pointed Gourd (Parval)",
-      "Taramira",
-      "Cabbage",
-      "Colacasia",
-      "Ridgeguard(Tori)",
+      "Bottle Gourd",
       "Coriander(Leaves)",
-      "Isabgul (Psyllium)",
-      "Mint(Pudina)",
-      "Guar",
-      "Pumpkin",
-      "Spinach",
-      "Soanf",
-      "Marigold(Loose)",
-      "Round Gourd",
-      "Castor Seed"
+      "Onion",
+      "Cabbage",
+      "Capsicum",
+      "Green Gram(Moong)(Whole)",
+      "Mustard",
+      "Barley(Jau)",
+      "Tomato",
+      "Bhindi(Ladies Finger)",
+      "Cauliflower",
+      "Jowar(Sorghum)",
+      "Potato"
     ],
     "districts": [
-      "Jhunjhunu",
-      "Ajmer",
-      "Balotra",
-      "Baran",
-      "Bundi",
-      "Dausa",
-      "Dudu",
-      "Dungarpur",
-      "Ganganagar",
-      "Jaipur",
       "Jalore",
-      "Jodhpur",
-      "Kota",
-      "Sanchore",
-      "Sikar",
-      "Swai Madhopur",
       "Tonk",
-      "Chittorgarh",
-      "Jodhpur Rural",
-      "Udaipur",
-      "Bikaner",
-      "Churu"
+      "Bharatpur",
+      "Jhunjhunu"
     ],
-    "date_min": "2024-09-30",
-    "date_max": "2024-09-30"
+    "date_min": "2026-06-07",
+    "date_max": "2026-06-07"
   },
   "timeline": {
-    "Cowpea (Lobia/Karamani)": {
+    "Brinjal": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        5950.0
-      ]
-    },
-    "Green Gram (Moong)(Whole)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        6748.3
-      ]
-    },
-    "Potato": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2052.43
+        600.0
       ]
     },
     "Wheat": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        2662.77
-      ]
-    },
-    "Corriander Seed": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        6312.86
-      ]
-    },
-    "Lentil (Masur)(Whole)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        5400.0
-      ]
-    },
-    "Paddy(Dhan)(Common)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2168.75
-      ]
-    },
-    "Soyabean": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        4371.7
-      ]
-    },
-    "Maize": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        1985.91
+        2260.0
       ]
     },
     "Bengal Gram(Gram)(Whole)": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        7043.5
+        5510.0
       ]
     },
-    "Mustard": {
+    "Black Gram(Urd Beans)(Whole)": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        6087.9
-      ]
-    },
-    "Bajra(Pearl Millet/Cumbu)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2294.0
-      ]
-    },
-    "Jowar(Sorghum)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2750.0
-      ]
-    },
-    "Garlic": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        18458.57
-      ]
-    },
-    "Banana": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        1750.0
-      ]
-    },
-    "Bottle Gourd": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        1366.67
-      ]
-    },
-    "Brinjal": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2916.67
-      ]
-    },
-    "Green Chilli": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        4025.0
-      ]
-    },
-    "Mousambi(Sweet Lime)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2000.0
-      ]
-    },
-    "Pomegranate": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        8750.0
-      ]
-    },
-    "Bhindi(Ladies Finger)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        1966.67
-      ]
-    },
-    "Lemon": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        5183.33
-      ]
-    },
-    "Apple": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        5250.0
-      ]
-    },
-    "Papaya": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2100.0
-      ]
-    },
-    "Pineapple": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        3350.0
-      ]
-    },
-    "Cummin Seed(Jeera)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        23050.0
-      ]
-    },
-    "Methi Seeds": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        4675.0
-      ]
-    },
-    "Onion": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        3629.29
-      ]
-    },
-    "Barley (Jau)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2247.0
-      ]
-    },
-    "Tomato": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        4163.12
-      ]
-    },
-    "Black Gram (Urd Beans)(Whole)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        6820.86
-      ]
-    },
-    "Guar Seed(Cluster Beans Seed)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        4900.0
-      ]
-    },
-    "Moath Dal": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        5450.0
-      ]
-    },
-    "Cauliflower": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        3766.67
-      ]
-    },
-    "Cucumbar(Kheera)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        1687.5
-      ]
-    },
-    "Tender Coconut": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        3500.0
-      ]
-    },
-    "Tinda": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        4000.0
-      ]
-    },
-    "Water Melon": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        750.0
-      ]
-    },
-    "Coconut": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        300.0
-      ]
-    },
-    "Orange": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2750.0
-      ]
-    },
-    "Capsicum": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        6033.33
-      ]
-    },
-    "Ginger(Green)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        4400.0
-      ]
-    },
-    "Long Melon(Kakri)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        3200.0
-      ]
-    },
-    "Rose(Loose))": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        6000.0
-      ]
-    },
-    "Linseed": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        5850.0
+        5500.0
       ]
     },
     "Bitter Gourd": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        3000.0
+        1800.0
       ]
     },
-    "Cluster Beans": {
+    "Bottle Gourd": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        5125.0
-      ]
-    },
-    "Pointed Gourd (Parval)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        3000.0
-      ]
-    },
-    "Taramira": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        5050.0
-      ]
-    },
-    "Cabbage": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2250.0
-      ]
-    },
-    "Colacasia": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2700.0
-      ]
-    },
-    "Ridgeguard(Tori)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2500.0
+        600.0
       ]
     },
     "Coriander(Leaves)": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        7000.0
+        2200.0
       ]
     },
-    "Isabgul (Psyllium)": {
+    "Onion": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        12500.0
+        1000.0
       ]
     },
-    "Mint(Pudina)": {
+    "Cabbage": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        3800.0
+        600.0
       ]
     },
-    "Guar": {
+    "Capsicum": {
       "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
-        4689.0
+        2600.0
       ]
     },
-    "Pumpkin": {
+    "Green Gram(Moong)(Whole)": {
       "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        1425.0
-      ]
-    },
-    "Spinach": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2000.0
-      ]
-    },
-    "Soanf": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        6380.0
-      ]
-    },
-    "Marigold(Loose)": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        3000.0
-      ]
-    },
-    "Round Gourd": {
-      "labels": [
-        "Sep 24"
-      ],
-      "prices": [
-        2000.0
-      ]
-    },
-    "Castor Seed": {
-      "labels": [
-        "Sep 24"
+        "Jun 26"
       ],
       "prices": [
         5000.0
       ]
+    },
+    "Mustard": {
+      "labels": [
+        "Jun 26"
+      ],
+      "prices": [
+        7627.5
+      ]
+    },
+    "Barley(Jau)": {
+      "labels": [
+        "Jun 26"
+      ],
+      "prices": [
+        2115.0
+      ]
+    },
+    "Tomato": {
+      "labels": [
+        "Jun 26"
+      ],
+      "prices": [
+        1500.0
+      ]
+    },
+    "Bhindi(Ladies Finger)": {
+      "labels": [
+        "Jun 26"
+      ],
+      "prices": [
+        1900.0
+      ]
+    },
+    "Cauliflower": {
+      "labels": [
+        "Jun 26"
+      ],
+      "prices": [
+        2600.0
+      ]
+    },
+    "Jowar(Sorghum)": {
+      "labels": [
+        "Jun 26"
+      ],
+      "prices": [
+        2345.0
+      ]
+    },
+    "Potato": {
+      "labels": [
+        "Jun 26"
+      ],
+      "prices": [
+        500.0
+      ]
     }
   },
-  "jaipur_vs_state": [
-    {
-      "month": "2024-09",
-      "commodity": "Apple",
-      "jaipur_avg": 5000.0,
-      "state_avg": 5250.0,
-      "difference": -250.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Banana",
-      "jaipur_avg": 2000.0,
-      "state_avg": 1750.0,
-      "difference": 250.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Bhindi(Ladies Finger)",
-      "jaipur_avg": 2000.0,
-      "state_avg": 1966.67,
-      "difference": 33.33
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Bitter Gourd",
-      "jaipur_avg": 2500.0,
-      "state_avg": 3000.0,
-      "difference": -500.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Bottle Gourd",
-      "jaipur_avg": 1500.0,
-      "state_avg": 1366.67,
-      "difference": 133.33
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Brinjal",
-      "jaipur_avg": 2250.0,
-      "state_avg": 2916.67,
-      "difference": -666.67
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Capsicum",
-      "jaipur_avg": 8100.0,
-      "state_avg": 6033.33,
-      "difference": 2066.67
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Cauliflower",
-      "jaipur_avg": 4000.0,
-      "state_avg": 3766.67,
-      "difference": 233.33
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Cluster Beans",
-      "jaipur_avg": 5750.0,
-      "state_avg": 5125.0,
-      "difference": 625.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Coriander(Leaves)",
-      "jaipur_avg": 7000.0,
-      "state_avg": 7000.0,
-      "difference": 0.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Cucumbar(Kheera)",
-      "jaipur_avg": 1950.0,
-      "state_avg": 1687.5,
-      "difference": 262.5
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Garlic",
-      "jaipur_avg": 20000.0,
-      "state_avg": 18458.57,
-      "difference": 1541.43
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Green Chilli",
-      "jaipur_avg": 4250.0,
-      "state_avg": 4025.0,
-      "difference": 225.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Lemon",
-      "jaipur_avg": 6250.0,
-      "state_avg": 5183.33,
-      "difference": 1066.67
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Mousambi(Sweet Lime)",
-      "jaipur_avg": 2000.0,
-      "state_avg": 2000.0,
-      "difference": 0.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Onion",
-      "jaipur_avg": 4000.0,
-      "state_avg": 3629.29,
-      "difference": 370.71
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Orange",
-      "jaipur_avg": 3500.0,
-      "state_avg": 2750.0,
-      "difference": 750.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Papaya",
-      "jaipur_avg": 2500.0,
-      "state_avg": 2100.0,
-      "difference": 400.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Pineapple",
-      "jaipur_avg": 5000.0,
-      "state_avg": 3350.0,
-      "difference": 1650.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Pointed Gourd (Parval)",
-      "jaipur_avg": 3000.0,
-      "state_avg": 3000.0,
-      "difference": 0.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Pomegranate",
-      "jaipur_avg": 12000.0,
-      "state_avg": 8750.0,
-      "difference": 3250.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Potato",
-      "jaipur_avg": 2050.0,
-      "state_avg": 2052.43,
-      "difference": -2.43
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Pumpkin",
-      "jaipur_avg": 1050.0,
-      "state_avg": 1425.0,
-      "difference": -375.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Spinach",
-      "jaipur_avg": 2000.0,
-      "state_avg": 2000.0,
-      "difference": 0.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Tender Coconut",
-      "jaipur_avg": 3500.0,
-      "state_avg": 3500.0,
-      "difference": 0.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Tinda",
-      "jaipur_avg": 4000.0,
-      "state_avg": 4000.0,
-      "difference": 0.0
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Tomato",
-      "jaipur_avg": 4500.0,
-      "state_avg": 4163.12,
-      "difference": 336.88
-    },
-    {
-      "month": "2024-09",
-      "commodity": "Water Melon",
-      "jaipur_avg": 750.0,
-      "state_avg": 750.0,
-      "difference": 0.0
-    }
-  ],
+  "jaipur_vs_state": [],
   "dispersion": [
     {
-      "commodity": "Cowpea (Lobia/Karamani)",
-      "mean_price": 5950.0,
-      "std_dev": 1343.5,
-      "cv": 22.58,
-      "min_price": 5000,
-      "max_price": 6900
-    },
-    {
-      "commodity": "Green Gram (Moong)(Whole)",
-      "mean_price": 6748.3,
-      "std_dev": 670.19,
-      "cv": 9.93,
-      "min_price": 5901,
-      "max_price": 8200
-    },
-    {
-      "commodity": "Potato",
-      "mean_price": 2052.43,
-      "std_dev": 210.89,
-      "cv": 10.28,
-      "min_price": 1700,
-      "max_price": 2300
+      "commodity": "Brinjal",
+      "mean_price": 600.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
+      "min_price": 600,
+      "max_price": 600
     },
     {
       "commodity": "Wheat",
-      "mean_price": 2662.77,
-      "std_dev": 88.79,
-      "cv": 3.33,
-      "min_price": 2450,
-      "max_price": 2887
-    },
-    {
-      "commodity": "Corriander Seed",
-      "mean_price": 6312.86,
-      "std_dev": 165.5,
-      "cv": 2.62,
-      "min_price": 6000,
-      "max_price": 6530
-    },
-    {
-      "commodity": "Lentil (Masur)(Whole)",
-      "mean_price": 5400.0,
+      "mean_price": 2260.0,
       "std_dev": 0.0,
       "cv": 0.0,
-      "min_price": 5400,
-      "max_price": 5400
-    },
-    {
-      "commodity": "Paddy(Dhan)(Common)",
-      "mean_price": 2168.75,
-      "std_dev": 400.42,
-      "cv": 18.46,
-      "min_price": 1605,
-      "max_price": 2500
-    },
-    {
-      "commodity": "Soyabean",
-      "mean_price": 4371.7,
-      "std_dev": 162.72,
-      "cv": 3.72,
-      "min_price": 4122,
-      "max_price": 4600
-    },
-    {
-      "commodity": "Maize",
-      "mean_price": 1985.91,
-      "std_dev": 309.28,
-      "cv": 15.57,
-      "min_price": 1540,
-      "max_price": 2725
+      "min_price": 2260,
+      "max_price": 2260
     },
     {
       "commodity": "Bengal Gram(Gram)(Whole)",
-      "mean_price": 7043.5,
-      "std_dev": 290.63,
-      "cv": 4.13,
-      "min_price": 6500,
-      "max_price": 7360
-    },
-    {
-      "commodity": "Mustard",
-      "mean_price": 6087.9,
-      "std_dev": 418.36,
-      "cv": 6.87,
-      "min_price": 5050,
-      "max_price": 6852
-    },
-    {
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "mean_price": 2294.0,
-      "std_dev": 110.64,
-      "cv": 4.82,
-      "min_price": 2125,
-      "max_price": 2552
-    },
-    {
-      "commodity": "Jowar(Sorghum)",
-      "mean_price": 2750.0,
-      "std_dev": 919.24,
-      "cv": 33.43,
-      "min_price": 2100,
-      "max_price": 3400
-    },
-    {
-      "commodity": "Garlic",
-      "mean_price": 18458.57,
-      "std_dev": 3658.64,
-      "cv": 19.82,
-      "min_price": 11000,
-      "max_price": 22310
-    },
-    {
-      "commodity": "Banana",
-      "mean_price": 1750.0,
-      "std_dev": 353.55,
-      "cv": 20.2,
-      "min_price": 1500,
-      "max_price": 2000
-    },
-    {
-      "commodity": "Bottle Gourd",
-      "mean_price": 1366.67,
-      "std_dev": 152.75,
-      "cv": 11.18,
-      "min_price": 1200,
-      "max_price": 1500
-    },
-    {
-      "commodity": "Brinjal",
-      "mean_price": 2916.67,
-      "std_dev": 579.51,
-      "cv": 19.87,
-      "min_price": 2250,
-      "max_price": 3300
-    },
-    {
-      "commodity": "Green Chilli",
-      "mean_price": 4025.0,
-      "std_dev": 318.2,
-      "cv": 7.91,
-      "min_price": 3800,
-      "max_price": 4250
-    },
-    {
-      "commodity": "Mousambi(Sweet Lime)",
-      "mean_price": 2000.0,
+      "mean_price": 5510.0,
       "std_dev": 0.0,
       "cv": 0.0,
-      "min_price": 2000,
-      "max_price": 2000
+      "min_price": 5510,
+      "max_price": 5510
     },
     {
-      "commodity": "Pomegranate",
-      "mean_price": 8750.0,
-      "std_dev": 4596.19,
-      "cv": 52.53,
+      "commodity": "Black Gram(Urd Beans)(Whole)",
+      "mean_price": 5500.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
       "min_price": 5500,
-      "max_price": 12000
-    },
-    {
-      "commodity": "Bhindi(Ladies Finger)",
-      "mean_price": 1966.67,
-      "std_dev": 550.76,
-      "cv": 28.0,
-      "min_price": 1400,
-      "max_price": 2500
-    },
-    {
-      "commodity": "Lemon",
-      "mean_price": 5183.33,
-      "std_dev": 1635.8,
-      "cv": 31.56,
-      "min_price": 3300,
-      "max_price": 6250
-    },
-    {
-      "commodity": "Apple",
-      "mean_price": 5250.0,
-      "std_dev": 353.55,
-      "cv": 6.73,
-      "min_price": 5000,
       "max_price": 5500
     },
     {
-      "commodity": "Papaya",
-      "mean_price": 2100.0,
-      "std_dev": 565.69,
-      "cv": 26.94,
-      "min_price": 1700,
-      "max_price": 2500
-    },
-    {
-      "commodity": "Pineapple",
-      "mean_price": 3350.0,
-      "std_dev": 2333.45,
-      "cv": 69.66,
-      "min_price": 1700,
-      "max_price": 5000
-    },
-    {
-      "commodity": "Cummin Seed(Jeera)",
-      "mean_price": 23050.0,
-      "std_dev": 70.71,
-      "cv": 0.31,
-      "min_price": 23000,
-      "max_price": 23100
-    },
-    {
-      "commodity": "Methi Seeds",
-      "mean_price": 4675.0,
-      "std_dev": 954.59,
-      "cv": 20.42,
-      "min_price": 4000,
-      "max_price": 5350
-    },
-    {
-      "commodity": "Onion",
-      "mean_price": 3629.29,
-      "std_dev": 692.28,
-      "cv": 19.07,
-      "min_price": 2750,
-      "max_price": 4300
-    },
-    {
-      "commodity": "Barley (Jau)",
-      "mean_price": 2247.0,
-      "std_dev": 173.26,
-      "cv": 7.71,
-      "min_price": 1950,
-      "max_price": 2370
-    },
-    {
-      "commodity": "Tomato",
-      "mean_price": 4163.12,
-      "std_dev": 573.04,
-      "cv": 13.76,
-      "min_price": 3200,
-      "max_price": 4800
-    },
-    {
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "mean_price": 6820.86,
-      "std_dev": 628.82,
-      "cv": 9.22,
-      "min_price": 5588,
-      "max_price": 8000
-    },
-    {
-      "commodity": "Guar Seed(Cluster Beans Seed)",
-      "mean_price": 4900.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 4900,
-      "max_price": 4900
-    },
-    {
-      "commodity": "Moath Dal",
-      "mean_price": 5450.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 5450,
-      "max_price": 5450
-    },
-    {
-      "commodity": "Cauliflower",
-      "mean_price": 3766.67,
-      "std_dev": 1365.04,
-      "cv": 36.24,
-      "min_price": 2300,
-      "max_price": 5000
-    },
-    {
-      "commodity": "Cucumbar(Kheera)",
-      "mean_price": 1687.5,
-      "std_dev": 278.01,
-      "cv": 16.47,
-      "min_price": 1300,
-      "max_price": 1950
-    },
-    {
-      "commodity": "Tender Coconut",
-      "mean_price": 3500.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 3500,
-      "max_price": 3500
-    },
-    {
-      "commodity": "Tinda",
-      "mean_price": 4000.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 4000,
-      "max_price": 4000
-    },
-    {
-      "commodity": "Water Melon",
-      "mean_price": 750.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 750,
-      "max_price": 750
-    },
-    {
-      "commodity": "Coconut",
-      "mean_price": 300.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 300,
-      "max_price": 300
-    },
-    {
-      "commodity": "Orange",
-      "mean_price": 2750.0,
-      "std_dev": 1060.66,
-      "cv": 38.57,
-      "min_price": 2000,
-      "max_price": 3500
-    },
-    {
-      "commodity": "Capsicum",
-      "mean_price": 6033.33,
-      "std_dev": 1921.8,
-      "cv": 31.85,
-      "min_price": 4300,
-      "max_price": 8100
-    },
-    {
-      "commodity": "Ginger(Green)",
-      "mean_price": 4400.0,
-      "std_dev": 1979.9,
-      "cv": 45.0,
-      "min_price": 3000,
-      "max_price": 5800
-    },
-    {
-      "commodity": "Long Melon(Kakri)",
-      "mean_price": 3200.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 3200,
-      "max_price": 3200
-    },
-    {
-      "commodity": "Rose(Loose))",
-      "mean_price": 6000.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 6000,
-      "max_price": 6000
-    },
-    {
-      "commodity": "Linseed",
-      "mean_price": 5850.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 5850,
-      "max_price": 5850
-    },
-    {
       "commodity": "Bitter Gourd",
-      "mean_price": 3000.0,
-      "std_dev": 707.11,
-      "cv": 23.57,
-      "min_price": 2500,
-      "max_price": 3500
-    },
-    {
-      "commodity": "Cluster Beans",
-      "mean_price": 5125.0,
-      "std_dev": 883.88,
-      "cv": 17.25,
-      "min_price": 4500,
-      "max_price": 5750
-    },
-    {
-      "commodity": "Pointed Gourd (Parval)",
-      "mean_price": 3000.0,
+      "mean_price": 1800.0,
       "std_dev": 0.0,
       "cv": 0.0,
-      "min_price": 3000,
-      "max_price": 3000
-    },
-    {
-      "commodity": "Taramira",
-      "mean_price": 5050.0,
-      "std_dev": 282.84,
-      "cv": 5.6,
-      "min_price": 4850,
-      "max_price": 5250
-    },
-    {
-      "commodity": "Cabbage",
-      "mean_price": 2250.0,
-      "std_dev": 70.71,
-      "cv": 3.14,
-      "min_price": 2200,
-      "max_price": 2300
-    },
-    {
-      "commodity": "Colacasia",
-      "mean_price": 2700.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 2700,
-      "max_price": 2700
-    },
-    {
-      "commodity": "Ridgeguard(Tori)",
-      "mean_price": 2500.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 2500,
-      "max_price": 2500
-    },
-    {
-      "commodity": "Coriander(Leaves)",
-      "mean_price": 7000.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 7000,
-      "max_price": 7000
-    },
-    {
-      "commodity": "Isabgul (Psyllium)",
-      "mean_price": 12500.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 12500,
-      "max_price": 12500
-    },
-    {
-      "commodity": "Mint(Pudina)",
-      "mean_price": 3800.0,
-      "std_dev": 0.0,
-      "cv": 0.0,
-      "min_price": 3800,
-      "max_price": 3800
-    },
-    {
-      "commodity": "Guar",
-      "mean_price": 4689.0,
-      "std_dev": 691.55,
-      "cv": 14.75,
-      "min_price": 4200,
-      "max_price": 5178
-    },
-    {
-      "commodity": "Pumpkin",
-      "mean_price": 1425.0,
-      "std_dev": 530.33,
-      "cv": 37.22,
-      "min_price": 1050,
+      "min_price": 1800,
       "max_price": 1800
     },
     {
-      "commodity": "Spinach",
-      "mean_price": 2000.0,
+      "commodity": "Bottle Gourd",
+      "mean_price": 600.0,
       "std_dev": 0.0,
       "cv": 0.0,
-      "min_price": 2000,
-      "max_price": 2000
+      "min_price": 600,
+      "max_price": 600
     },
     {
-      "commodity": "Soanf",
-      "mean_price": 6380.0,
+      "commodity": "Coriander(Leaves)",
+      "mean_price": 2200.0,
       "std_dev": 0.0,
       "cv": 0.0,
-      "min_price": 6380,
-      "max_price": 6380
+      "min_price": 2200,
+      "max_price": 2200
     },
     {
-      "commodity": "Marigold(Loose)",
-      "mean_price": 3000.0,
+      "commodity": "Onion",
+      "mean_price": 1000.0,
       "std_dev": 0.0,
       "cv": 0.0,
-      "min_price": 3000,
-      "max_price": 3000
+      "min_price": 1000,
+      "max_price": 1000
     },
     {
-      "commodity": "Round Gourd",
-      "mean_price": 2000.0,
+      "commodity": "Cabbage",
+      "mean_price": 600.0,
       "std_dev": 0.0,
       "cv": 0.0,
-      "min_price": 2000,
-      "max_price": 2000
+      "min_price": 600,
+      "max_price": 600
     },
     {
-      "commodity": "Castor Seed",
+      "commodity": "Capsicum",
+      "mean_price": 2600.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
+      "min_price": 2600,
+      "max_price": 2600
+    },
+    {
+      "commodity": "Green Gram(Moong)(Whole)",
       "mean_price": 5000.0,
       "std_dev": 0.0,
       "cv": 0.0,
       "min_price": 5000,
       "max_price": 5000
+    },
+    {
+      "commodity": "Mustard",
+      "mean_price": 7627.5,
+      "std_dev": 215.67,
+      "cv": 2.83,
+      "min_price": 7475,
+      "max_price": 7780
+    },
+    {
+      "commodity": "Barley(Jau)",
+      "mean_price": 2115.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
+      "min_price": 2115,
+      "max_price": 2115
+    },
+    {
+      "commodity": "Tomato",
+      "mean_price": 1500.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
+      "min_price": 1500,
+      "max_price": 1500
+    },
+    {
+      "commodity": "Bhindi(Ladies Finger)",
+      "mean_price": 1900.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
+      "min_price": 1900,
+      "max_price": 1900
+    },
+    {
+      "commodity": "Cauliflower",
+      "mean_price": 2600.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
+      "min_price": 2600,
+      "max_price": 2600
+    },
+    {
+      "commodity": "Jowar(Sorghum)",
+      "mean_price": 2345.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
+      "min_price": 2345,
+      "max_price": 2345
+    },
+    {
+      "commodity": "Potato",
+      "mean_price": 500.0,
+      "std_dev": 0.0,
+      "cv": 0.0,
+      "min_price": 500,
+      "max_price": 500
     }
   ],
   "top_mandis": [
     {
-      "mandi": "Anta",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 94.5
-    },
-    {
-      "mandi": "Anta",
-      "commodity": "Mustard",
-      "total_arrivals": 6.3
-    },
-    {
-      "mandi": "Anta",
-      "commodity": "Soyabean",
-      "total_arrivals": 74.4
-    },
-    {
-      "mandi": "Anta",
-      "commodity": "Wheat",
-      "total_arrivals": 147.3
-    },
-    {
-      "mandi": "Atru",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 60.4
-    },
-    {
-      "mandi": "Atru",
-      "commodity": "Corriander Seed",
-      "total_arrivals": 18.3
-    },
-    {
-      "mandi": "Atru",
-      "commodity": "Mustard",
-      "total_arrivals": 54.0
-    },
-    {
-      "mandi": "Atru",
-      "commodity": "Soyabean",
-      "total_arrivals": 106.9
-    },
-    {
-      "mandi": "Atru",
-      "commodity": "Wheat",
-      "total_arrivals": 111.9
-    },
-    {
-      "mandi": "Balotra",
+      "mandi": "Bayana Apmc",
       "commodity": "Onion",
-      "total_arrivals": 146.0
+      "total_arrivals": 105.2
     },
     {
-      "mandi": "Balotra",
+      "mandi": "Bayana Apmc",
       "commodity": "Potato",
-      "total_arrivals": 66.1
+      "total_arrivals": 105.0
     },
     {
-      "mandi": "Balotra",
+      "mandi": "Bayana Apmc",
       "commodity": "Tomato",
-      "total_arrivals": 54.5
+      "total_arrivals": 98.0
     },
     {
-      "mandi": "Baran",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "total_arrivals": 34.2
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 139.7
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Corriander Seed",
-      "total_arrivals": 39.6
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Garlic",
-      "total_arrivals": 144.1
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 53.1
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Lentil (Masur)(Whole)",
-      "total_arrivals": 21.0
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Maize",
-      "total_arrivals": 21.3
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Methi Seeds",
-      "total_arrivals": 72.5
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Mustard",
-      "total_arrivals": 37.3
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Paddy(Dhan)(Common)",
-      "total_arrivals": 56.4
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Soyabean",
-      "total_arrivals": 46.6
-    },
-    {
-      "mandi": "Baran",
-      "commodity": "Wheat",
-      "total_arrivals": 93.9
-    },
-    {
-      "mandi": "Begu",
-      "commodity": "Wheat",
-      "total_arrivals": 66.8
-    },
-    {
-      "mandi": "Bundi",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "total_arrivals": 14.0
-    },
-    {
-      "mandi": "Bundi",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 9.0
-    },
-    {
-      "mandi": "Bundi",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 10.2
-    },
-    {
-      "mandi": "Bundi",
-      "commodity": "Maize",
-      "total_arrivals": 96.5
-    },
-    {
-      "mandi": "Bundi",
-      "commodity": "Mustard",
-      "total_arrivals": 64.2
-    },
-    {
-      "mandi": "Bundi",
-      "commodity": "Paddy(Dhan)(Common)",
-      "total_arrivals": 32.7
-    },
-    {
-      "mandi": "Bundi",
-      "commodity": "Soyabean",
-      "total_arrivals": 103.5
-    },
-    {
-      "mandi": "Bundi",
-      "commodity": "Wheat",
-      "total_arrivals": 36.6
-    },
-    {
-      "mandi": "Chhabra",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 42.9
-    },
-    {
-      "mandi": "Chhabra",
-      "commodity": "Corriander Seed",
-      "total_arrivals": 14.7
-    },
-    {
-      "mandi": "Chhabra",
-      "commodity": "Garlic",
-      "total_arrivals": 110.4
-    },
-    {
-      "mandi": "Chhabra",
-      "commodity": "Maize",
-      "total_arrivals": 48.0
-    },
-    {
-      "mandi": "Chhabra",
-      "commodity": "Mustard",
-      "total_arrivals": 141.9
-    },
-    {
-      "mandi": "Chhabra",
-      "commodity": "Soyabean",
-      "total_arrivals": 38.9
-    },
-    {
-      "mandi": "Chhabra",
-      "commodity": "Wheat",
-      "total_arrivals": 11.1
-    },
-    {
-      "mandi": "Chhipabarod (Chhabra)",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "total_arrivals": 42.9
-    },
-    {
-      "mandi": "Chhipabarod (Chhabra)",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 93.6
-    },
-    {
-      "mandi": "Chhipabarod (Chhabra)",
-      "commodity": "Corriander Seed",
-      "total_arrivals": 7.6
-    },
-    {
-      "mandi": "Chhipabarod (Chhabra)",
-      "commodity": "Maize",
-      "total_arrivals": 108.8
-    },
-    {
-      "mandi": "Chhipabarod (Chhabra)",
-      "commodity": "Mustard",
-      "total_arrivals": 115.5
-    },
-    {
-      "mandi": "Chhipabarod (Chhabra)",
-      "commodity": "Soyabean",
-      "total_arrivals": 9.1
-    },
-    {
-      "mandi": "Chhipabarod (Chhabra)",
-      "commodity": "Wheat",
-      "total_arrivals": 43.1
-    },
-    {
-      "mandi": "Dooni",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 62.5
-    },
-    {
-      "mandi": "Dooni",
-      "commodity": "Barley (Jau)",
-      "total_arrivals": 24.2
-    },
-    {
-      "mandi": "Dooni",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "total_arrivals": 117.3
-    },
-    {
-      "mandi": "Dooni",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 99.1
-    },
-    {
-      "mandi": "Dooni",
-      "commodity": "Mustard",
-      "total_arrivals": 87.2
-    },
-    {
-      "mandi": "Dooni",
-      "commodity": "Wheat",
-      "total_arrivals": 85.2
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 65.5
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Barley (Jau)",
-      "total_arrivals": 30.3
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 18.7
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Guar Seed(Cluster Beans Seed)",
-      "total_arrivals": 47.9
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Jowar(Sorghum)",
-      "total_arrivals": 132.5
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Maize",
-      "total_arrivals": 31.0
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Mustard",
-      "total_arrivals": 101.3
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Taramira",
-      "total_arrivals": 29.9
-    },
-    {
-      "mandi": "Dudu",
-      "commodity": "Wheat",
-      "total_arrivals": 121.6
-    },
-    {
-      "mandi": "Dungarpur",
-      "commodity": "Onion",
-      "total_arrivals": 19.9
-    },
-    {
-      "mandi": "Dungarpur",
-      "commodity": "Potato",
-      "total_arrivals": 142.0
-    },
-    {
-      "mandi": "Dungarpur",
-      "commodity": "Tomato",
-      "total_arrivals": 145.0
-    },
-    {
-      "mandi": "Fatehnagar",
-      "commodity": "Maize",
-      "total_arrivals": 114.3
-    },
-    {
-      "mandi": "Fatehnagar",
-      "commodity": "Mustard",
-      "total_arrivals": 101.4
-    },
-    {
-      "mandi": "Fatehnagar",
-      "commodity": "Wheat",
-      "total_arrivals": 36.8
-    },
-    {
-      "mandi": "Gangapurcity(Old Lal Mandi)",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 30.2
-    },
-    {
-      "mandi": "Gangapurcity(Old Lal Mandi)",
-      "commodity": "Wheat",
-      "total_arrivals": 142.1
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Apple",
-      "total_arrivals": 87.9
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Banana",
-      "total_arrivals": 93.9
-    },
-    {
-      "mandi": "Jaipur (F&V)",
+      "mandi": "Jalore Apmc",
       "commodity": "Bhindi(Ladies Finger)",
-      "total_arrivals": 18.7
+      "total_arrivals": 53.2
     },
     {
-      "mandi": "Jaipur (F&V)",
+      "mandi": "Jalore Apmc",
       "commodity": "Bitter Gourd",
-      "total_arrivals": 136.6
+      "total_arrivals": 6.4
     },
     {
-      "mandi": "Jaipur (F&V)",
+      "mandi": "Jalore Apmc",
       "commodity": "Bottle Gourd",
-      "total_arrivals": 29.2
+      "total_arrivals": 40.8
     },
     {
-      "mandi": "Jaipur (F&V)",
+      "mandi": "Jalore Apmc",
       "commodity": "Brinjal",
-      "total_arrivals": 148.7
+      "total_arrivals": 107.7
     },
     {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Capsicum",
-      "total_arrivals": 22.8
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Cauliflower",
-      "total_arrivals": 15.1
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Cluster Beans",
-      "total_arrivals": 82.4
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Coriander(Leaves)",
-      "total_arrivals": 114.4
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Cucumbar(Kheera)",
-      "total_arrivals": 18.0
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Garlic",
-      "total_arrivals": 92.1
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Green Chilli",
-      "total_arrivals": 38.6
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Lemon",
-      "total_arrivals": 54.4
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Mousambi(Sweet Lime)",
-      "total_arrivals": 141.7
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Onion",
-      "total_arrivals": 132.5
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Orange",
-      "total_arrivals": 25.3
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Papaya",
-      "total_arrivals": 8.0
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Pineapple",
-      "total_arrivals": 64.5
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Pointed Gourd (Parval)",
-      "total_arrivals": 74.9
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Pomegranate",
-      "total_arrivals": 99.2
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Potato",
-      "total_arrivals": 83.0
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Pumpkin",
-      "total_arrivals": 91.0
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Spinach",
-      "total_arrivals": 83.8
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Tender Coconut",
-      "total_arrivals": 138.0
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Tinda",
-      "total_arrivals": 64.0
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Tomato",
-      "total_arrivals": 41.2
-    },
-    {
-      "mandi": "Jaipur (F&V)",
-      "commodity": "Water Melon",
-      "total_arrivals": 25.8
-    },
-    {
-      "mandi": "Jalore",
-      "commodity": "Bhindi(Ladies Finger)",
-      "total_arrivals": 93.1
-    },
-    {
-      "mandi": "Jalore",
-      "commodity": "Bottle Gourd",
-      "total_arrivals": 134.1
-    },
-    {
-      "mandi": "Jalore",
-      "commodity": "Brinjal",
-      "total_arrivals": 15.2
-    },
-    {
-      "mandi": "Jalore",
+      "mandi": "Jalore Apmc",
       "commodity": "Cabbage",
-      "total_arrivals": 19.4
+      "total_arrivals": 52.4
     },
     {
-      "mandi": "Jalore",
+      "mandi": "Jalore Apmc",
       "commodity": "Capsicum",
-      "total_arrivals": 45.3
+      "total_arrivals": 6.6
     },
     {
-      "mandi": "Jalore",
+      "mandi": "Jalore Apmc",
       "commodity": "Cauliflower",
-      "total_arrivals": 108.6
+      "total_arrivals": 68.6
     },
     {
-      "mandi": "Jalore",
-      "commodity": "Cucumbar(Kheera)",
-      "total_arrivals": 52.1
+      "mandi": "Jalore Apmc",
+      "commodity": "Coriander(Leaves)",
+      "total_arrivals": 110.3
     },
     {
-      "mandi": "Jalore",
-      "commodity": "Ginger(Green)",
-      "total_arrivals": 109.2
+      "mandi": "Malpura Apmc",
+      "commodity": "Barley(Jau)",
+      "total_arrivals": 56.5
     },
     {
-      "mandi": "Jalore",
-      "commodity": "Guar",
-      "total_arrivals": 51.2
+      "mandi": "Malpura Apmc",
+      "commodity": "Bengal Gram(Gram)(Whole)",
+      "total_arrivals": 11.3
     },
     {
-      "mandi": "Jalore",
-      "commodity": "Lemon",
-      "total_arrivals": 79.3
+      "mandi": "Malpura Apmc",
+      "commodity": "Black Gram(Urd Beans)(Whole)",
+      "total_arrivals": 96.8
     },
     {
-      "mandi": "Jalore",
-      "commodity": "Potato",
-      "total_arrivals": 15.6
-    },
-    {
-      "mandi": "Jalore",
-      "commodity": "Tomato",
-      "total_arrivals": 12.4
-    },
-    {
-      "mandi": "Jhunjhunu",
-      "commodity": "Mustard",
-      "total_arrivals": 40.0
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Apple",
-      "total_arrivals": 38.4
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Banana",
-      "total_arrivals": 124.1
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Coconut",
-      "total_arrivals": 47.5
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Garlic",
-      "total_arrivals": 30.6
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Mousambi(Sweet Lime)",
-      "total_arrivals": 81.2
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Onion",
-      "total_arrivals": 106.2
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Orange",
-      "total_arrivals": 135.5
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Papaya",
-      "total_arrivals": 37.0
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Pineapple",
-      "total_arrivals": 32.0
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Pomegranate",
-      "total_arrivals": 62.4
-    },
-    {
-      "mandi": "Jodhpur (F&V)",
-      "commodity": "Potato",
-      "total_arrivals": 118.0
-    },
-    {
-      "mandi": "Jodhpur (Grain)",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 119.9
-    },
-    {
-      "mandi": "Jodhpur (Grain)",
-      "commodity": "Corriander Seed",
-      "total_arrivals": 32.3
-    },
-    {
-      "mandi": "Jodhpur (Grain)",
-      "commodity": "Cummin Seed(Jeera)",
-      "total_arrivals": 55.8
-    },
-    {
-      "mandi": "Jodhpur (Grain)",
-      "commodity": "Garlic",
-      "total_arrivals": 142.0
-    },
-    {
-      "mandi": "Jodhpur (Grain)",
-      "commodity": "Green Gram (Moong)(Whole)",
+      "mandi": "Malpura Apmc",
+      "commodity": "Green Gram(Moong)(Whole)",
       "total_arrivals": 46.0
     },
     {
-      "mandi": "Jodhpur (Grain)",
-      "commodity": "Isabgul (Psyllium)",
-      "total_arrivals": 76.5
-    },
-    {
-      "mandi": "Jodhpur (Grain)",
-      "commodity": "Soanf",
-      "total_arrivals": 86.4
-    },
-    {
-      "mandi": "Jodhpur (Grain)",
-      "commodity": "Taramira",
-      "total_arrivals": 71.8
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Bhindi(Ladies Finger)",
-      "total_arrivals": 127.8
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Bitter Gourd",
-      "total_arrivals": 105.5
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Bottle Gourd",
-      "total_arrivals": 82.2
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Brinjal",
-      "total_arrivals": 92.1
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Cabbage",
-      "total_arrivals": 102.3
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Capsicum",
-      "total_arrivals": 103.1
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Cauliflower",
-      "total_arrivals": 103.9
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Cluster Beans",
-      "total_arrivals": 28.5
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Colacasia",
-      "total_arrivals": 75.5
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Cucumbar(Kheera)",
-      "total_arrivals": 149.1
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Ginger(Green)",
-      "total_arrivals": 103.5
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Green Chilli",
-      "total_arrivals": 38.7
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Lemon",
-      "total_arrivals": 68.0
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Long Melon(Kakri)",
-      "total_arrivals": 142.2
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Marigold(Loose)",
-      "total_arrivals": 61.2
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Mint(Pudina)",
-      "total_arrivals": 95.5
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Pumpkin",
-      "total_arrivals": 127.0
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Ridgeguard(Tori)",
-      "total_arrivals": 112.1
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Rose(Loose))",
-      "total_arrivals": 47.9
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Round Gourd",
-      "total_arrivals": 36.8
-    },
-    {
-      "mandi": "Jodhpur(F&V)(Paota)",
-      "commodity": "Tomato",
-      "total_arrivals": 111.5
-    },
-    {
-      "mandi": "Kawai Salpura (Atru)",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "total_arrivals": 40.5
-    },
-    {
-      "mandi": "Kawai Salpura (Atru)",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 132.8
-    },
-    {
-      "mandi": "Kawai Salpura (Atru)",
-      "commodity": "Maize",
-      "total_arrivals": 148.2
-    },
-    {
-      "mandi": "Kawai Salpura (Atru)",
-      "commodity": "Mustard",
-      "total_arrivals": 65.3
-    },
-    {
-      "mandi": "Kawai Salpura (Atru)",
-      "commodity": "Soyabean",
-      "total_arrivals": 79.2
-    },
-    {
-      "mandi": "Kawai Salpura (Atru)",
-      "commodity": "Wheat",
-      "total_arrivals": 7.0
-    },
-    {
-      "mandi": "Khajuwala",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 40.0
-    },
-    {
-      "mandi": "Khajuwala",
-      "commodity": "Mustard",
-      "total_arrivals": 138.2
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "total_arrivals": 44.4
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 10.7
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Corriander Seed",
-      "total_arrivals": 114.8
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Garlic",
-      "total_arrivals": 13.4
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 65.8
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Linseed",
-      "total_arrivals": 36.6
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Maize",
-      "total_arrivals": 130.7
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Methi Seeds",
-      "total_arrivals": 145.5
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Mustard",
-      "total_arrivals": 95.8
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Paddy(Dhan)(Common)",
-      "total_arrivals": 102.0
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Soyabean",
-      "total_arrivals": 23.3
-    },
-    {
-      "mandi": "Kota",
-      "commodity": "Wheat",
-      "total_arrivals": 133.1
-    },
-    {
-      "mandi": "Lalsot",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 80.0
-    },
-    {
-      "mandi": "Lalsot",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "total_arrivals": 142.7
-    },
-    {
-      "mandi": "Lalsot",
-      "commodity": "Mustard",
-      "total_arrivals": 119.0
-    },
-    {
-      "mandi": "Lalsot",
-      "commodity": "Wheat",
-      "total_arrivals": 84.5
-    },
-    {
-      "mandi": "Madanganj Kishangarh",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 45.9
-    },
-    {
-      "mandi": "Madanganj Kishangarh",
-      "commodity": "Cowpea (Lobia/Karamani)",
-      "total_arrivals": 134.0
-    },
-    {
-      "mandi": "Madanganj Kishangarh",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 65.6
-    },
-    {
-      "mandi": "Madanganj Kishangarh",
-      "commodity": "Onion",
-      "total_arrivals": 29.4
-    },
-    {
-      "mandi": "Madanganj Kishangarh",
-      "commodity": "Tomato",
-      "total_arrivals": 111.5
-    },
-    {
-      "mandi": "Malpura",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 9.6
-    },
-    {
-      "mandi": "Malpura",
-      "commodity": "Barley (Jau)",
-      "total_arrivals": 73.0
-    },
-    {
-      "mandi": "Malpura",
-      "commodity": "Bengal Gram(Gram)(Whole)",
-      "total_arrivals": 43.4
-    },
-    {
-      "mandi": "Malpura",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 96.9
-    },
-    {
-      "mandi": "Malpura",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 114.9
-    },
-    {
-      "mandi": "Malpura",
+      "mandi": "Malpura Apmc",
       "commodity": "Jowar(Sorghum)",
-      "total_arrivals": 91.1
+      "total_arrivals": 77.0
     },
     {
-      "mandi": "Malpura",
-      "commodity": "Maize",
-      "total_arrivals": 73.2
-    },
-    {
-      "mandi": "Malpura",
+      "mandi": "Malpura Apmc",
       "commodity": "Mustard",
-      "total_arrivals": 7.4
+      "total_arrivals": 45.5
     },
     {
-      "mandi": "Malpura",
+      "mandi": "Malpura Apmc",
       "commodity": "Wheat",
-      "total_arrivals": 105.9
+      "total_arrivals": 84.8
     },
     {
-      "mandi": "Malpura(Todaraisingh)",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 18.5
-    },
-    {
-      "mandi": "Malpura(Todaraisingh)",
-      "commodity": "Barley (Jau)",
-      "total_arrivals": 27.3
-    },
-    {
-      "mandi": "Malpura(Todaraisingh)",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 140.4
-    },
-    {
-      "mandi": "Malpura(Todaraisingh)",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 110.7
-    },
-    {
-      "mandi": "Malpura(Todaraisingh)",
+      "mandi": "Surajgarh Apmc",
       "commodity": "Mustard",
-      "total_arrivals": 109.4
-    },
-    {
-      "mandi": "Malpura(Todaraisingh)",
-      "commodity": "Wheat",
-      "total_arrivals": 123.3
-    },
-    {
-      "mandi": "Mandawari",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 76.4
-    },
-    {
-      "mandi": "Mandawari",
-      "commodity": "Mustard",
-      "total_arrivals": 18.0
-    },
-    {
-      "mandi": "Mandawari",
-      "commodity": "Wheat",
-      "total_arrivals": 136.7
-    },
-    {
-      "mandi": "Nahargarh",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 11.6
-    },
-    {
-      "mandi": "Nahargarh",
-      "commodity": "Maize",
-      "total_arrivals": 51.3
-    },
-    {
-      "mandi": "Nahargarh",
-      "commodity": "Mustard",
-      "total_arrivals": 16.8
-    },
-    {
-      "mandi": "Nahargarh",
-      "commodity": "Paddy(Dhan)(Common)",
-      "total_arrivals": 67.0
-    },
-    {
-      "mandi": "Nahargarh",
-      "commodity": "Soyabean",
-      "total_arrivals": 109.4
-    },
-    {
-      "mandi": "Nahargarh",
-      "commodity": "Wheat",
-      "total_arrivals": 42.5
-    },
-    {
-      "mandi": "Nawalgarh",
-      "commodity": "Cowpea (Lobia/Karamani)",
-      "total_arrivals": 116.4
-    },
-    {
-      "mandi": "Ositan Mathania",
-      "commodity": "Cummin Seed(Jeera)",
-      "total_arrivals": 5.2
-    },
-    {
-      "mandi": "Ositan Mathania",
-      "commodity": "Wheat",
-      "total_arrivals": 71.7
-    },
-    {
-      "mandi": "Raniwara",
-      "commodity": "Castor Seed",
-      "total_arrivals": 48.1
-    },
-    {
-      "mandi": "Raniwara",
-      "commodity": "Mustard",
-      "total_arrivals": 139.5
-    },
-    {
-      "mandi": "Sadulpur",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 107.1
-    },
-    {
-      "mandi": "Samraniyan",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 5.3
-    },
-    {
-      "mandi": "Samraniyan",
-      "commodity": "Corriander Seed",
-      "total_arrivals": 60.7
-    },
-    {
-      "mandi": "Samraniyan",
-      "commodity": "Maize",
-      "total_arrivals": 29.3
-    },
-    {
-      "mandi": "Samraniyan",
-      "commodity": "Soyabean",
-      "total_arrivals": 43.1
-    },
-    {
-      "mandi": "Samraniyan",
-      "commodity": "Wheat",
-      "total_arrivals": 55.8
-    },
-    {
-      "mandi": "Sikar",
-      "commodity": "Cucumbar(Kheera)",
-      "total_arrivals": 7.1
-    },
-    {
-      "mandi": "Sikar",
-      "commodity": "Onion",
-      "total_arrivals": 149.3
-    },
-    {
-      "mandi": "Sikar",
-      "commodity": "Potato",
-      "total_arrivals": 22.3
-    },
-    {
-      "mandi": "Sikar",
-      "commodity": "Tomato",
-      "total_arrivals": 101.0
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Bajra(Pearl Millet/Cumbu)",
-      "total_arrivals": 14.5
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Barley (Jau)",
-      "total_arrivals": 93.8
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Garlic",
-      "total_arrivals": 72.8
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Green Gram (Moong)(Whole)",
-      "total_arrivals": 12.3
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Guar",
-      "total_arrivals": 23.1
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Moath Dal",
-      "total_arrivals": 134.1
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Mustard",
-      "total_arrivals": 88.6
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Onion",
-      "total_arrivals": 105.4
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Potato",
-      "total_arrivals": 86.8
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Tomato",
-      "total_arrivals": 137.7
-    },
-    {
-      "mandi": "Suratgarh",
-      "commodity": "Wheat",
-      "total_arrivals": 77.5
-    },
-    {
-      "mandi": "Uniyara",
-      "commodity": "Black Gram (Urd Beans)(Whole)",
-      "total_arrivals": 139.1
-    },
-    {
-      "mandi": "Uniyara",
-      "commodity": "Mustard",
-      "total_arrivals": 62.7
-    },
-    {
-      "mandi": "Uniyara",
-      "commodity": "Wheat",
-      "total_arrivals": 51.9
+      "total_arrivals": 100.2
     }
   ]
 }

@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  
+  --color-mandi-green: #d4af37; /* Gold / Aurum accent */
+  --color-mandi-gold: #d4af37;
+  --color-mandi-yellow: #ca8a04;
+  --color-mandi-amber: #d4af37;
+  --color-mandi-olive: #a1a1aa; /* Zinc secondary */
+  --color-mandi-charcoal: #0a0a0a; /* Premium deep black card canvas */
+  --color-mandi-beige: #050505; /* Black root background */
+  --color-mandi-border: #1a1a1a; /* Sophisticated very dark border divider */
+}
+
+/* Custom layout elements for a high-craft researcher theme */
+.mandi-grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(212, 175, 55, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 55, 0.02) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.mandi-grid-bg-dark {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.01) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.01) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Smooth customs */
+::selection {
+  background-color: #d4af37;
+  color: #050505;
+}
+
+/* Scrollbar styling for Sophisticated Dark */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+/* Animating marquee for ticker */
+@keyframes infinite-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-infinite-scroll {
+  display: flex;
+  width: max-content;
+  animation: infinite-scroll 45s linear infinite;
+}
