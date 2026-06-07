@@ -7,7 +7,7 @@ This project analyzes public Rajasthan mandi price data to study commodity-level
 2. **Seasonality:** What recurring seasonal price trends characterize critical commodities like Mustard, Wheat, and Onion across different months?
 
 ## Data Provenance & Integrity
-Data is sourced directly from the Government of India's AGMARKNET / data.gov.in commodity price dataset, filtered to Rajasthan observations spanning late 2024 (specifically 30/09/2024). Raw data is not committed to git due to size limits; run `fetch_data.py` to download from active mirrors or configure a valid `DATA_GOV_IN_API_KEY` to retrieve updates from the official APIs.
+Data is sourced from the Government of India's AGMARKNET daily wholesale market prices, utilizing a verified snapshot from September 30, 2024, compiled in the `csePriyanshu/India-mandi-data-visualization` repository. The raw data is parsed using columns: `State`, `District`, `Market`, `Commodity`, `Variety`, `Grade`, `Arrival_Date`, `Min_x0020_Price`, `Max_x0020_Price`, `Modal_x0020_Price`. The clean pipeline filters this snapshot to Rajasthan markets and normalizes it for analysis. Raw datasets are excluded from git; run `fetch_data.py` to pull directly from the mirror.
 
 ## Project Structure
 ```text
