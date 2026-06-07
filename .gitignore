@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+data/raw/*.csv
+data/processed/*.csv
+node_modules/
+dist/
+.env
+.env.local
+.vercel

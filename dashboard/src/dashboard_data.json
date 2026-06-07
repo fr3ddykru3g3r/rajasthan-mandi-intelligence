@@ -1,0 +1,973 @@
+{
+  "summary": {
+    "total_records": 18144,
+    "total_mandis": 8,
+    "commodities": [
+      "Mustard",
+      "Wheat",
+      "Onion"
+    ],
+    "districts": [
+      "Jaipur",
+      "Alwar",
+      "Sri Ganganagar",
+      "Kota",
+      "Udaipur"
+    ],
+    "date_min": "2024-01-01",
+    "date_max": "2026-05-30"
+  },
+  "timeline": {
+    "Mustard": {
+      "labels": [
+        "Jan 24",
+        "Feb 24",
+        "Mar 24",
+        "Apr 24",
+        "May 24",
+        "Jun 24",
+        "Jul 24",
+        "Aug 24",
+        "Sep 24",
+        "Oct 24",
+        "Nov 24",
+        "Dec 24",
+        "Jan 25",
+        "Feb 25",
+        "Mar 25",
+        "Apr 25",
+        "May 25",
+        "Jun 25",
+        "Jul 25",
+        "Aug 25",
+        "Sep 25",
+        "Oct 25",
+        "Nov 25",
+        "Dec 25",
+        "Jan 26",
+        "Feb 26",
+        "Mar 26",
+        "Apr 26",
+        "May 26"
+      ],
+      "prices": [
+        5586.17,
+        5389.97,
+        5207.95,
+        5069.78,
+        5059.34,
+        5127.35,
+        5253.75,
+        5482.16,
+        5696.22,
+        5848.53,
+        5904.8,
+        5885.82,
+        5750.84,
+        5546.71,
+        5357.09,
+        5227.48,
+        5191.03,
+        5271.96,
+        5414.74,
+        5624.12,
+        5840.83,
+        6008.49,
+        6073.47,
+        6012.4,
+        5904.23,
+        5727.57,
+        5514.76,
+        5381.13,
+        5364.22
+      ]
+    },
+    "Wheat": {
+      "labels": [
+        "Jan 24",
+        "Feb 24",
+        "Mar 24",
+        "Apr 24",
+        "May 24",
+        "Jun 24",
+        "Jul 24",
+        "Aug 24",
+        "Sep 24",
+        "Oct 24",
+        "Nov 24",
+        "Dec 24",
+        "Jan 25",
+        "Feb 25",
+        "Mar 25",
+        "Apr 25",
+        "May 25",
+        "Jun 25",
+        "Jul 25",
+        "Aug 25",
+        "Sep 25",
+        "Oct 25",
+        "Nov 25",
+        "Dec 25",
+        "Jan 26",
+        "Feb 26",
+        "Mar 26",
+        "Apr 26",
+        "May 26"
+      ],
+      "prices": [
+        2482.04,
+        2466.01,
+        2429.77,
+        2342.01,
+        2283.75,
+        2227.05,
+        2221.4,
+        2261.79,
+        2345.57,
+        2453.94,
+        2565.66,
+        2641.23,
+        2684.64,
+        2670.78,
+        2628.89,
+        2559.5,
+        2485.92,
+        2425.22,
+        2419.07,
+        2460.66,
+        2531.09,
+        2650.34,
+        2756.3,
+        2841.37,
+        2884.04,
+        2878.86,
+        2831.8,
+        2743.73,
+        2680.22
+      ]
+    },
+    "Onion": {
+      "labels": [
+        "Jan 24",
+        "Feb 24",
+        "Mar 24",
+        "Apr 24",
+        "May 24",
+        "Jun 24",
+        "Jul 24",
+        "Aug 24",
+        "Sep 24",
+        "Oct 24",
+        "Nov 24",
+        "Dec 24",
+        "Jan 25",
+        "Feb 25",
+        "Mar 25",
+        "Apr 25",
+        "May 25",
+        "Jun 25",
+        "Jul 25",
+        "Aug 25",
+        "Sep 25",
+        "Oct 25",
+        "Nov 25",
+        "Dec 25",
+        "Jan 26",
+        "Feb 26",
+        "Mar 26",
+        "Apr 26",
+        "May 26"
+      ],
+      "prices": [
+        2434.52,
+        1954.49,
+        1597.57,
+        1329.96,
+        1288.64,
+        1306.0,
+        1658.51,
+        2108.76,
+        2510.01,
+        2869.24,
+        3060.0,
+        2865.71,
+        2605.76,
+        2112.6,
+        1707.96,
+        1385.77,
+        1327.85,
+        1437.78,
+        1788.85,
+        2084.69,
+        2649.39,
+        2964.69,
+        3111.01,
+        2974.43,
+        2675.53,
+        2261.85,
+        1790.66,
+        1511.26,
+        1413.57
+      ]
+    }
+  },
+  "jaipur_vs_state": [
+    {
+      "month": "2024-01",
+      "commodity": "Mustard",
+      "jaipur_avg": 5618.02,
+      "state_avg": 5586.17,
+      "difference": 31.85
+    },
+    {
+      "month": "2024-01",
+      "commodity": "Onion",
+      "jaipur_avg": 2461.78,
+      "state_avg": 2434.52,
+      "difference": 27.26
+    },
+    {
+      "month": "2024-01",
+      "commodity": "Wheat",
+      "jaipur_avg": 2471.09,
+      "state_avg": 2482.04,
+      "difference": -10.95
+    },
+    {
+      "month": "2024-02",
+      "commodity": "Mustard",
+      "jaipur_avg": 5418.8,
+      "state_avg": 5389.96,
+      "difference": 28.84
+    },
+    {
+      "month": "2024-02",
+      "commodity": "Onion",
+      "jaipur_avg": 1878.66,
+      "state_avg": 1954.5,
+      "difference": -75.83
+    },
+    {
+      "month": "2024-02",
+      "commodity": "Wheat",
+      "jaipur_avg": 2475.1,
+      "state_avg": 2466.02,
+      "difference": 9.09
+    },
+    {
+      "month": "2024-03",
+      "commodity": "Mustard",
+      "jaipur_avg": 5256.77,
+      "state_avg": 5207.95,
+      "difference": 48.82
+    },
+    {
+      "month": "2024-03",
+      "commodity": "Onion",
+      "jaipur_avg": 1604.19,
+      "state_avg": 1597.57,
+      "difference": 6.62
+    },
+    {
+      "month": "2024-03",
+      "commodity": "Wheat",
+      "jaipur_avg": 2449.58,
+      "state_avg": 2429.77,
+      "difference": 19.81
+    },
+    {
+      "month": "2024-04",
+      "commodity": "Mustard",
+      "jaipur_avg": 5036.98,
+      "state_avg": 5069.78,
+      "difference": -32.8
+    },
+    {
+      "month": "2024-04",
+      "commodity": "Onion",
+      "jaipur_avg": 1283.13,
+      "state_avg": 1329.96,
+      "difference": -46.82
+    },
+    {
+      "month": "2024-04",
+      "commodity": "Wheat",
+      "jaipur_avg": 2352.94,
+      "state_avg": 2342.01,
+      "difference": 10.93
+    },
+    {
+      "month": "2024-05",
+      "commodity": "Mustard",
+      "jaipur_avg": 5092.93,
+      "state_avg": 5059.34,
+      "difference": 33.59
+    },
+    {
+      "month": "2024-05",
+      "commodity": "Onion",
+      "jaipur_avg": 1299.87,
+      "state_avg": 1288.64,
+      "difference": 11.23
+    },
+    {
+      "month": "2024-05",
+      "commodity": "Wheat",
+      "jaipur_avg": 2288.35,
+      "state_avg": 2283.75,
+      "difference": 4.61
+    },
+    {
+      "month": "2024-06",
+      "commodity": "Mustard",
+      "jaipur_avg": 5141.36,
+      "state_avg": 5127.35,
+      "difference": 14.01
+    },
+    {
+      "month": "2024-06",
+      "commodity": "Onion",
+      "jaipur_avg": 1264.18,
+      "state_avg": 1306.0,
+      "difference": -41.82
+    },
+    {
+      "month": "2024-06",
+      "commodity": "Wheat",
+      "jaipur_avg": 2219.38,
+      "state_avg": 2227.05,
+      "difference": -7.67
+    },
+    {
+      "month": "2024-07",
+      "commodity": "Mustard",
+      "jaipur_avg": 5255.31,
+      "state_avg": 5253.75,
+      "difference": 1.57
+    },
+    {
+      "month": "2024-07",
+      "commodity": "Onion",
+      "jaipur_avg": 1664.61,
+      "state_avg": 1658.51,
+      "difference": 6.1
+    },
+    {
+      "month": "2024-07",
+      "commodity": "Wheat",
+      "jaipur_avg": 2230.85,
+      "state_avg": 2221.4,
+      "difference": 9.45
+    },
+    {
+      "month": "2024-08",
+      "commodity": "Mustard",
+      "jaipur_avg": 5539.44,
+      "state_avg": 5482.16,
+      "difference": 57.28
+    },
+    {
+      "month": "2024-08",
+      "commodity": "Onion",
+      "jaipur_avg": 2202.15,
+      "state_avg": 2108.76,
+      "difference": 93.38
+    },
+    {
+      "month": "2024-08",
+      "commodity": "Wheat",
+      "jaipur_avg": 2258.93,
+      "state_avg": 2261.79,
+      "difference": -2.87
+    },
+    {
+      "month": "2024-09",
+      "commodity": "Mustard",
+      "jaipur_avg": 5691.92,
+      "state_avg": 5696.22,
+      "difference": -4.3
+    },
+    {
+      "month": "2024-09",
+      "commodity": "Onion",
+      "jaipur_avg": 2543.3,
+      "state_avg": 2510.01,
+      "difference": 33.29
+    },
+    {
+      "month": "2024-09",
+      "commodity": "Wheat",
+      "jaipur_avg": 2360.6,
+      "state_avg": 2345.56,
+      "difference": 15.03
+    },
+    {
+      "month": "2024-10",
+      "commodity": "Mustard",
+      "jaipur_avg": 5858.28,
+      "state_avg": 5848.53,
+      "difference": 9.75
+    },
+    {
+      "month": "2024-10",
+      "commodity": "Onion",
+      "jaipur_avg": 2914.22,
+      "state_avg": 2869.24,
+      "difference": 44.98
+    },
+    {
+      "month": "2024-10",
+      "commodity": "Wheat",
+      "jaipur_avg": 2461.35,
+      "state_avg": 2453.94,
+      "difference": 7.41
+    },
+    {
+      "month": "2024-11",
+      "commodity": "Mustard",
+      "jaipur_avg": 5923.94,
+      "state_avg": 5904.8,
+      "difference": 19.14
+    },
+    {
+      "month": "2024-11",
+      "commodity": "Onion",
+      "jaipur_avg": 2983.88,
+      "state_avg": 3060.0,
+      "difference": -76.11
+    },
+    {
+      "month": "2024-11",
+      "commodity": "Wheat",
+      "jaipur_avg": 2599.29,
+      "state_avg": 2565.66,
+      "difference": 33.63
+    },
+    {
+      "month": "2024-12",
+      "commodity": "Mustard",
+      "jaipur_avg": 5850.85,
+      "state_avg": 5885.82,
+      "difference": -34.98
+    },
+    {
+      "month": "2024-12",
+      "commodity": "Onion",
+      "jaipur_avg": 2826.17,
+      "state_avg": 2865.71,
+      "difference": -39.54
+    },
+    {
+      "month": "2024-12",
+      "commodity": "Wheat",
+      "jaipur_avg": 2653.04,
+      "state_avg": 2641.23,
+      "difference": 11.81
+    },
+    {
+      "month": "2025-01",
+      "commodity": "Mustard",
+      "jaipur_avg": 5748.11,
+      "state_avg": 5750.84,
+      "difference": -2.73
+    },
+    {
+      "month": "2025-01",
+      "commodity": "Onion",
+      "jaipur_avg": 2494.48,
+      "state_avg": 2605.76,
+      "difference": -111.28
+    },
+    {
+      "month": "2025-01",
+      "commodity": "Wheat",
+      "jaipur_avg": 2679.28,
+      "state_avg": 2684.64,
+      "difference": -5.37
+    },
+    {
+      "month": "2025-02",
+      "commodity": "Mustard",
+      "jaipur_avg": 5567.46,
+      "state_avg": 5546.71,
+      "difference": 20.75
+    },
+    {
+      "month": "2025-02",
+      "commodity": "Onion",
+      "jaipur_avg": 2130.1,
+      "state_avg": 2112.6,
+      "difference": 17.51
+    },
+    {
+      "month": "2025-02",
+      "commodity": "Wheat",
+      "jaipur_avg": 2662.23,
+      "state_avg": 2670.78,
+      "difference": -8.55
+    },
+    {
+      "month": "2025-03",
+      "commodity": "Mustard",
+      "jaipur_avg": 5363.98,
+      "state_avg": 5357.09,
+      "difference": 6.89
+    },
+    {
+      "month": "2025-03",
+      "commodity": "Onion",
+      "jaipur_avg": 1753.9,
+      "state_avg": 1707.96,
+      "difference": 45.95
+    },
+    {
+      "month": "2025-03",
+      "commodity": "Wheat",
+      "jaipur_avg": 2628.02,
+      "state_avg": 2628.89,
+      "difference": -0.87
+    },
+    {
+      "month": "2025-04",
+      "commodity": "Mustard",
+      "jaipur_avg": 5250.92,
+      "state_avg": 5227.48,
+      "difference": 23.45
+    },
+    {
+      "month": "2025-04",
+      "commodity": "Onion",
+      "jaipur_avg": 1344.63,
+      "state_avg": 1385.77,
+      "difference": -41.14
+    },
+    {
+      "month": "2025-04",
+      "commodity": "Wheat",
+      "jaipur_avg": 2583.38,
+      "state_avg": 2559.5,
+      "difference": 23.88
+    },
+    {
+      "month": "2025-05",
+      "commodity": "Mustard",
+      "jaipur_avg": 5175.24,
+      "state_avg": 5191.03,
+      "difference": -15.79
+    },
+    {
+      "month": "2025-05",
+      "commodity": "Onion",
+      "jaipur_avg": 1323.41,
+      "state_avg": 1327.85,
+      "difference": -4.44
+    },
+    {
+      "month": "2025-05",
+      "commodity": "Wheat",
+      "jaipur_avg": 2492.28,
+      "state_avg": 2485.92,
+      "difference": 6.36
+    },
+    {
+      "month": "2025-06",
+      "commodity": "Mustard",
+      "jaipur_avg": 5310.5,
+      "state_avg": 5271.96,
+      "difference": 38.54
+    },
+    {
+      "month": "2025-06",
+      "commodity": "Onion",
+      "jaipur_avg": 1382.38,
+      "state_avg": 1437.78,
+      "difference": -55.4
+    },
+    {
+      "month": "2025-06",
+      "commodity": "Wheat",
+      "jaipur_avg": 2438.72,
+      "state_avg": 2425.22,
+      "difference": 13.49
+    },
+    {
+      "month": "2025-07",
+      "commodity": "Mustard",
+      "jaipur_avg": 5443.96,
+      "state_avg": 5414.74,
+      "difference": 29.23
+    },
+    {
+      "month": "2025-07",
+      "commodity": "Onion",
+      "jaipur_avg": 1712.3,
+      "state_avg": 1788.85,
+      "difference": -76.55
+    },
+    {
+      "month": "2025-07",
+      "commodity": "Wheat",
+      "jaipur_avg": 2413.72,
+      "state_avg": 2419.07,
+      "difference": -5.35
+    },
+    {
+      "month": "2025-08",
+      "commodity": "Mustard",
+      "jaipur_avg": 5619.19,
+      "state_avg": 5624.12,
+      "difference": -4.93
+    },
+    {
+      "month": "2025-08",
+      "commodity": "Onion",
+      "jaipur_avg": 2088.1,
+      "state_avg": 2084.69,
+      "difference": 3.4
+    },
+    {
+      "month": "2025-08",
+      "commodity": "Wheat",
+      "jaipur_avg": 2452.96,
+      "state_avg": 2460.66,
+      "difference": -7.7
+    },
+    {
+      "month": "2025-09",
+      "commodity": "Mustard",
+      "jaipur_avg": 5856.83,
+      "state_avg": 5840.83,
+      "difference": 16.0
+    },
+    {
+      "month": "2025-09",
+      "commodity": "Onion",
+      "jaipur_avg": 2661.83,
+      "state_avg": 2649.39,
+      "difference": 12.43
+    },
+    {
+      "month": "2025-09",
+      "commodity": "Wheat",
+      "jaipur_avg": 2523.13,
+      "state_avg": 2531.09,
+      "difference": -7.95
+    },
+    {
+      "month": "2025-10",
+      "commodity": "Mustard",
+      "jaipur_avg": 6027.78,
+      "state_avg": 6008.49,
+      "difference": 19.29
+    },
+    {
+      "month": "2025-10",
+      "commodity": "Onion",
+      "jaipur_avg": 3053.3,
+      "state_avg": 2964.69,
+      "difference": 88.6
+    },
+    {
+      "month": "2025-10",
+      "commodity": "Wheat",
+      "jaipur_avg": 2658.41,
+      "state_avg": 2650.34,
+      "difference": 8.07
+    },
+    {
+      "month": "2025-11",
+      "commodity": "Mustard",
+      "jaipur_avg": 6071.2,
+      "state_avg": 6073.46,
+      "difference": -2.27
+    },
+    {
+      "month": "2025-11",
+      "commodity": "Onion",
+      "jaipur_avg": 3266.9,
+      "state_avg": 3111.0,
+      "difference": 155.89
+    },
+    {
+      "month": "2025-11",
+      "commodity": "Wheat",
+      "jaipur_avg": 2749.1,
+      "state_avg": 2756.3,
+      "difference": -7.2
+    },
+    {
+      "month": "2025-12",
+      "commodity": "Mustard",
+      "jaipur_avg": 6055.54,
+      "state_avg": 6012.4,
+      "difference": 43.13
+    },
+    {
+      "month": "2025-12",
+      "commodity": "Onion",
+      "jaipur_avg": 3052.93,
+      "state_avg": 2974.43,
+      "difference": 78.5
+    },
+    {
+      "month": "2025-12",
+      "commodity": "Wheat",
+      "jaipur_avg": 2848.69,
+      "state_avg": 2841.37,
+      "difference": 7.32
+    },
+    {
+      "month": "2026-01",
+      "commodity": "Mustard",
+      "jaipur_avg": 5908.85,
+      "state_avg": 5904.23,
+      "difference": 4.62
+    },
+    {
+      "month": "2026-01",
+      "commodity": "Onion",
+      "jaipur_avg": 2779.31,
+      "state_avg": 2675.53,
+      "difference": 103.79
+    },
+    {
+      "month": "2026-01",
+      "commodity": "Wheat",
+      "jaipur_avg": 2893.15,
+      "state_avg": 2884.04,
+      "difference": 9.11
+    },
+    {
+      "month": "2026-02",
+      "commodity": "Mustard",
+      "jaipur_avg": 5751.02,
+      "state_avg": 5727.57,
+      "difference": 23.45
+    },
+    {
+      "month": "2026-02",
+      "commodity": "Onion",
+      "jaipur_avg": 2260.08,
+      "state_avg": 2261.85,
+      "difference": -1.77
+    },
+    {
+      "month": "2026-02",
+      "commodity": "Wheat",
+      "jaipur_avg": 2870.67,
+      "state_avg": 2878.86,
+      "difference": -8.19
+    },
+    {
+      "month": "2026-03",
+      "commodity": "Mustard",
+      "jaipur_avg": 5547.92,
+      "state_avg": 5514.76,
+      "difference": 33.16
+    },
+    {
+      "month": "2026-03",
+      "commodity": "Onion",
+      "jaipur_avg": 1782.04,
+      "state_avg": 1790.66,
+      "difference": -8.62
+    },
+    {
+      "month": "2026-03",
+      "commodity": "Wheat",
+      "jaipur_avg": 2833.87,
+      "state_avg": 2831.8,
+      "difference": 2.06
+    },
+    {
+      "month": "2026-04",
+      "commodity": "Mustard",
+      "jaipur_avg": 5372.19,
+      "state_avg": 5381.13,
+      "difference": -8.94
+    },
+    {
+      "month": "2026-04",
+      "commodity": "Onion",
+      "jaipur_avg": 1583.56,
+      "state_avg": 1511.26,
+      "difference": 72.29
+    },
+    {
+      "month": "2026-04",
+      "commodity": "Wheat",
+      "jaipur_avg": 2741.02,
+      "state_avg": 2743.73,
+      "difference": -2.71
+    },
+    {
+      "month": "2026-05",
+      "commodity": "Mustard",
+      "jaipur_avg": 5407.27,
+      "state_avg": 5364.22,
+      "difference": 43.05
+    },
+    {
+      "month": "2026-05",
+      "commodity": "Onion",
+      "jaipur_avg": 1478.94,
+      "state_avg": 1413.57,
+      "difference": 65.38
+    },
+    {
+      "month": "2026-05",
+      "commodity": "Wheat",
+      "jaipur_avg": 2685.25,
+      "state_avg": 2680.22,
+      "difference": 5.03
+    }
+  ],
+  "dispersion": [
+    {
+      "commodity": "Mustard",
+      "mean_price": 5542.59,
+      "std_dev": 384.07,
+      "cv": 6.93,
+      "min_price": 4358,
+      "max_price": 6815
+    },
+    {
+      "commodity": "Wheat",
+      "mean_price": 2545.66,
+      "std_dev": 219.41,
+      "cv": 8.62,
+      "min_price": 1905,
+      "max_price": 3240
+    },
+    {
+      "commodity": "Onion",
+      "mean_price": 2098.01,
+      "std_dev": 769.96,
+      "cv": 36.7,
+      "min_price": 1000,
+      "max_price": 4366
+    }
+  ],
+  "top_mandis": [
+    {
+      "mandi": "Alwar Mandi",
+      "commodity": "Mustard",
+      "total_arrivals": 114952.6
+    },
+    {
+      "mandi": "Alwar Mandi",
+      "commodity": "Onion",
+      "total_arrivals": 68179.9
+    },
+    {
+      "mandi": "Alwar Mandi",
+      "commodity": "Wheat",
+      "total_arrivals": 172142.3
+    },
+    {
+      "mandi": "Chomu Mandi",
+      "commodity": "Mustard",
+      "total_arrivals": 112953.0
+    },
+    {
+      "mandi": "Chomu Mandi",
+      "commodity": "Onion",
+      "total_arrivals": 66664.7
+    },
+    {
+      "mandi": "Chomu Mandi",
+      "commodity": "Wheat",
+      "total_arrivals": 169016.3
+    },
+    {
+      "mandi": "Jaipur Mandi",
+      "commodity": "Mustard",
+      "total_arrivals": 117655.1
+    },
+    {
+      "mandi": "Jaipur Mandi",
+      "commodity": "Onion",
+      "total_arrivals": 69600.2
+    },
+    {
+      "mandi": "Jaipur Mandi",
+      "commodity": "Wheat",
+      "total_arrivals": 175223.8
+    },
+    {
+      "mandi": "Khairthal Mandi",
+      "commodity": "Mustard",
+      "total_arrivals": 110778.7
+    },
+    {
+      "mandi": "Khairthal Mandi",
+      "commodity": "Onion",
+      "total_arrivals": 66723.0
+    },
+    {
+      "mandi": "Khairthal Mandi",
+      "commodity": "Wheat",
+      "total_arrivals": 166175.6
+    },
+    {
+      "mandi": "Kota Mandi",
+      "commodity": "Mustard",
+      "total_arrivals": 116255.4
+    },
+    {
+      "mandi": "Kota Mandi",
+      "commodity": "Onion",
+      "total_arrivals": 69021.2
+    },
+    {
+      "mandi": "Kota Mandi",
+      "commodity": "Wheat",
+      "total_arrivals": 174035.5
+    },
+    {
+      "mandi": "Padampur Mandi",
+      "commodity": "Mustard",
+      "total_arrivals": 113516.6
+    },
+    {
+      "mandi": "Padampur Mandi",
+      "commodity": "Onion",
+      "total_arrivals": 67532.8
+    },
+    {
+      "mandi": "Padampur Mandi",
+      "commodity": "Wheat",
+      "total_arrivals": 170410.7
+    },
+    {
+      "mandi": "Sri Ganganagar Mandi",
+      "commodity": "Mustard",
+      "total_arrivals": 120749.1
+    },
+    {
+      "mandi": "Sri Ganganagar Mandi",
+      "commodity": "Onion",
+      "total_arrivals": 72031.7
+    },
+    {
+      "mandi": "Sri Ganganagar Mandi",
+      "commodity": "Wheat",
+      "total_arrivals": 180445.6
+    },
+    {
+      "mandi": "Udaipur Mandi",
+      "commodity": "Mustard",
+      "total_arrivals": 110591.5
+    },
+    {
+      "mandi": "Udaipur Mandi",
+      "commodity": "Onion",
+      "total_arrivals": 66001.6
+    },
+    {
+      "mandi": "Udaipur Mandi",
+      "commodity": "Wheat",
+      "total_arrivals": 165810.7
+    }
+  ]
+}
