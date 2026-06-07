@@ -1,6 +1,6 @@
 # Rajasthan Mandi Intelligence
 
-Rajasthan Mandi Intelligence is a reproducible market-analysis project that uses official mandi price data to measure cross-market dispersion, Jaipur district price premiums, and commodity-specific pricing bands across Rajasthan.
+Rajasthan Mandi Intelligence is a reproducible market-analysis and decision-support prototype built on official mandi price data. It identifies cross-market price dispersion, Jaipur district premiums, and percentile-based procurement heuristics for selected commodities.
 
 ## Primary Research Objectives
 - **Price Dispersion Analysis**: Verify statistical dispersion between spatial nodes (Jaipur, Jodhpur, Kota, etc.) for mustard, wheat, and onion crops.

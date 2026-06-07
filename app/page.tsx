@@ -70,6 +70,7 @@ export default function RajasthanMandiPortal() {
   const [optPrice, setOptPrice] = useState<number>(2000);
   const [optVolume, setOptVolume] = useState<number>(120);
   const [optIsJaipur, setOptIsJaipur] = useState<boolean>(false);
+  const [optTransit, setOptTransit] = useState<number>(120); // user-adjustable scenario assumption
   const [optResult, setOptResult] = useState<any>(null);
 
   const calculateDecision = () => {
@@ -144,11 +145,11 @@ export default function RajasthanMandiPortal() {
     let arbitrage = null;
     if (!optIsJaipur && jaipurPremiumPercent > 0) {
       const expectedJaipurPrice = optPrice * (1 + jaipurPremiumPercent / 100);
-      const transportCostEst = 120;
+      const transportCostEst = optTransit;
       const profit = expectedJaipurPrice - optPrice - transportCostEst;
       if (profit > 0) {
         arbitrage = {
-          msg: `Jaipur trades at a systematic +${jaipurPremiumPercent}% premium. Sell in Jaipur instead for an estimated net profit of +₹${Math.round(profit)}/qtl after ₹${transportCostEst}/qtl transit fees.`,
+          msg: `Jaipur trades at a systematic +${jaipurPremiumPercent}% premium. Sell in Jaipur instead for an estimated net profit of +₹${Math.round(profit)}/qtl after ₹${transportCostEst}/qtl illustrative transit fees.`,
           profit: Math.round(profit)
         };
       }
@@ -167,7 +168,7 @@ export default function RajasthanMandiPortal() {
 
   useEffect(() => {
     calculateDecision();
-  }, [optCommodity, optPrice, optVolume, optIsJaipur]);
+  }, [optCommodity, optPrice, optVolume, optIsJaipur, optTransit]);
 
   // State for AI analysis tab
   const [aiPrompt, setAiPrompt] = useState<string>("");
@@ -1215,12 +1216,12 @@ A percentile-based stocking rule buy trigger is set to or below the 10th percent
                   </div>
                 </div>
 
-                {/* Farmer & Trader Decision Support Tool */}
+                {/* Farmer & Trader Decision-Support Prototype */}
                 <div className="lg:col-span-6 bg-[#0a0a0a] border border-[#1a1a1a] p-6 rounded-sm shadow-xl space-y-5">
                   <div className="flex items-center gap-3 border-b border-[#1a1a1a] pb-4">
                     <Cpu size={14} className="text-[#d4af37]" />
                     <h3 className="font-serif text-white tracking-wide text-lg font-light">
-                      Farmer & Trader Decision Support Tool
+                      Farmer & Trader Decision-Support Prototype
                     </h3>
                   </div>
 
@@ -1262,7 +1263,18 @@ A percentile-based stocking rule buy trigger is set to or below the 10th percent
                       />
                     </div>
 
-                    <div className="flex items-center pt-5 pl-2">
+                    <div className="space-y-1">
+                      <label className="font-mono text-[9px] text-zinc-550 uppercase">ILLUSTRATIVE TRANSIT FEE (₹/QTL) :</label>
+                      <input
+                        type="number"
+                        value={optTransit}
+                        onChange={(e) => setOptTransit(Number(e.target.value))}
+                        className="w-full bg-[#050505] border border-[#1a1a1a] text-white text-xs font-mono p-2 rounded-sm focus:outline-none focus:border-[#d4af37]"
+                      />
+                      <span className="block font-mono text-[8px] text-zinc-600 uppercase">Scenario Assumption</span>
+                    </div>
+
+                    <div className="flex items-center pt-2 pl-2 col-span-2">
                       <label className="flex items-center gap-2 text-xs text-zinc-350 cursor-pointer select-none">
                         <input
                           type="checkbox"
@@ -1311,6 +1323,10 @@ A percentile-based stocking rule buy trigger is set to or below the 10th percent
                             <span>{optResult.arbitrage.msg}</span>
                           </div>
                         )}
+                        
+                        <div className="text-[9px] text-zinc-600 font-mono leading-normal pt-2.5 border-t border-zinc-900/50">
+                          * Recommendations are heuristic and not financial, trading, or procurement advice.
+                        </div>
                       </div>
                     </div>
                   )}
@@ -1648,7 +1664,7 @@ A percentile-based stocking rule buy trigger is set to or below the 10th percent
                       <Cpu size={32} className="text-[#d4af37] mb-2 stroke-1" />
                       <div className="font-serif text-xs text-zinc-300 font-semibold uppercase tracking-wider">WORKSPACE STANDBY</div>
                       <p className="max-w-md text-xs text-zinc-500 font-sans mt-1">
-                        Select a prompt suggestion card on the left sidebar to generate a complete peer-reviewed findings summary based directly on actual Rajasthan mandi values.
+                        Select a prompt suggestion card on the left sidebar to generate a complete research-style findings summary based directly on actual Rajasthan mandi values.
                       </p>
                     </div>
                   )}
