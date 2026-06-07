@@ -1,13 +1,13 @@
-# Rajasthan Mandi Intelligence
+# Rajasthan Mandi Intelligence (Pipeline & Methodology Demo)
 
-This project analyzes public Rajasthan mandi price data to study commodity-level price dispersion and seasonal dynamics across markets, with an emphasis on interpretable patterns rather than black-box forecasting. Rajasthan is India's largest state by area, with significant agricultural trade flowing through mandis in Jaipur, Kota, and Udaipur — making price dispersion across these markets economically meaningful.
+This repository demonstrates a reproducible data pipeline and interactive dashboard for Rajasthan mandi price analysis. The current analysis is based on a real single-day snapshot (September 30, 2024) as a proof-of-concept; multi-year analysis and automated real-time feeds will be integrated as API keys are acquired. It showcases how spatial price dispersion and district-level consumption premiums can be processed and visualized.
 
-## Research Question
-1. **Price Dispersion:** Do systematically higher or lower modal prices exist across distinct Rajasthan mandi markets on matching transaction dates?
-2. **Seasonality:** What recurring seasonal price trends characterize critical commodities like Mustard, Wheat, and Onion across different months?
+## Research Question (Proof-of-Concept)
+1. **Price Dispersion:** How does commodity pricing vary geographically across different markets on the same trading day?
+2. **consumption premiums:** Do consumer hubs (like Jaipur) trade at a premium compared to state-wide wholesale baselines?
 
 ## Data Provenance & Integrity
-Data is sourced from the Government of India's AGMARKNET daily wholesale market prices, utilizing a verified snapshot from September 30, 2024, compiled in the `csePriyanshu/India-mandi-data-visualization` repository. The raw data is parsed using columns: `State`, `District`, `Market`, `Commodity`, `Variety`, `Grade`, `Arrival_Date`, `Min_x0020_Price`, `Max_x0020_Price`, `Modal_x0020_Price`. The clean pipeline filters this snapshot to Rajasthan markets and normalizes it for analysis. Raw datasets are excluded from git; run `fetch_data.py` to pull directly from the mirror.
+Data is sourced from a real snapshot (September 30, 2024) of the Government of India's AGMARKNET daily wholesale market prices, compiled in the `csePriyanshu/India-mandi-data-visualization` repository. The raw dataset contains columns: `State`, `District`, `Market`, `Commodity`, `Variety`, `Grade`, `Arrival_Date`, `Min_x0020_Price`, `Max_x0020_Price`, `Modal_x0020_Price`. Because this dataset represents a single-day snapshot, all time-series seasonality features function as proof-of-concept demonstrations. Raw data is excluded from version control; run `fetch_data.py` to pull directly from the mirror.
 
 ## Project Structure
 ```text
